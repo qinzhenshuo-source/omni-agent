@@ -5,7 +5,7 @@ argument-hint: "<任务描述 or 空=自主模式> [--domain auto|code|security|
 metadata:
   author: 浪浪山
   version: "1.0.0"
-  homepage: "https://github.com/langlangshan/omni-agent"
+  homepage: "https://github.com/qinzhenshuo-source/omni-agent"
 tools:
   - Read
   - Write

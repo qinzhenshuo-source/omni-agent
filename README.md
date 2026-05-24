@@ -38,7 +38,7 @@ Omni Agent 是 Claude Code 的"超级指挥官" Skill。你给它一个意图，
 
 ```bash
 # 克隆仓库
-git clone https://github.com/langlangshan/omni-agent.git
+git clone https://github.com/qinzhenshuo-source/omni-agent.git
 
 # 复制到 Claude Code skills 目录
 cp -r omni-agent/SKILL.md ~/.claude/skills/omni-agent/
